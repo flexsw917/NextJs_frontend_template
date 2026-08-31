@@ -1,3 +1,5 @@
+
+
 # Frontend Template
 
 A production-ready Next.js template with authentication, protected routes, and modular architecture.
@@ -336,7 +338,7 @@ RHF-adapted components are in `src/components/base/_rhf/`. They wrap base compon
 Available components:
 - `RHFInput` - Text input
 - `RHFPasswordInput` - Password input with visibility toggle
-- `RHFTextarea` - Textarea
+- `RHFTextArea` - Textarea
 - `RHFCheckbox` - Checkbox
 - `RHFNumberInput` - Number input with increment/decrement
 
